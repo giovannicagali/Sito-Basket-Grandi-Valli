@@ -52,7 +52,7 @@ window.BGV_PARTITE = [
   { giornata: 5,  data: '2026-11-12', ora: '21:30', casa: 'cerea',      ospite: 'bgv', risultato: [48, 56] },
   { giornata: 6,  data: '2026-11-20', ora: '21:00', casa: 'bgv',        ospite: 'greengiants', risultato: [64, 38] },
   { giornata: 7,  data: '2026-11-27', ora: '21:00', casa: 'zevio',      ospite: 'bgv', risultato: [57, 73] },
-  { giornata: 8,  data: '2026-12-04', ora: '21:00', casa: 'bgv',        ospite: 'pgsamba' },
+  { giornata: 8,  data: '2026-12-04', ora: '21:00', casa: 'bgv',        ospite: 'pgsamba', risultato: [58, 45] },
   { giornata: 9,  data: '2026-12-10', ora: '21:00', casa: 'oppeano',    ospite: 'bgv' },
   { giornata: 10, data: '2027-01-15', ora: '21:00', casa: 'bgv',        ospite: 'sanantonio' },
   { giornata: 11, data: '2027-01-22', ora: '21:30', casa: 'vigasio',    ospite: 'bgv' }
