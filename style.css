@@ -1064,7 +1064,7 @@ section{ padding: 72px 0; position:relative; }
   .page-content{ padding: 24px 0 32px; }
   .sponsor-grid-full, .collab-grid{ grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .sponsor-card{ padding: 12px; }
-  .footer-top{ grid-template-columns: 1fr; gap: 26px; }
+  .footer-top{ grid-template-columns: 1fr; gap: 26px; padding-top: 36px; padding-bottom: 36px; }
   .cal-tabs{ flex-wrap: nowrap; overflow-x: auto; }
   .roster-panel{ padding: 22px 20px; }
   .roster-panel-head h2{ font-size: 24px; }
