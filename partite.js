@@ -39,11 +39,12 @@ window.BGV_SQUADRE = {
   pgsamba:    { nome: 'Pgsamba',                  logo: '/assets/loghi/pgs.jpeg',           palestra: 'fincato' },
   oppeano:    { nome: 'Pol. Oppeano',             logo: '/assets/loghi/oppeano.jpg',           palestra: 'oppeano' },
   sanantonio: { nome: 'San Antonio',              logo: '/assets/loghi/san-antonio.jpg',       palestra: 'monteforte' },
-  vigasio:    { nome: 'Vigasio Vipers',           logo: '/assets/loghi/vigasio-vipers.png',    palestra: 'isola' }
+  vigasio:    { nome: 'Vigasio Vipers',           logo: '/assets/loghi/vigasio-vipers.png',    palestra: 'isola' },
+  sdeng:      { nome: 'Sdeng Bardolino',          logo: '/assets/loghi/sdeng-bardolino.jpg',   palestra: null }
 };
 
 window.BGV_PARTITE = [
-  { tipo: 'Coppa CSI Verona', data: '2026-10-09', ora: '21:00', casa: 'bgv',        ospite: 'cowboys', risultato: [70, 65] },
+  { tipo: 'Coppa CSI Verona · 1ª giornata', data: '2026-10-09', ora: '21:00', casa: 'bgv',        ospite: 'cowboys', risultato: [70, 65] },
 
   { giornata: 1,  data: '2026-10-16', ora: '21:00', casa: 'bgv',        ospite: 'mantova', risultato: [59, 57] },
   { giornata: 2,  data: '2026-10-23', riposo: true },
@@ -54,6 +55,7 @@ window.BGV_PARTITE = [
   { giornata: 7,  data: '2026-11-27', ora: '21:00', casa: 'zevio',      ospite: 'bgv', risultato: [57, 73] },
   { giornata: 8,  data: '2026-12-04', ora: '21:00', casa: 'bgv',        ospite: 'pgsamba', risultato: [58, 45] },
   { giornata: 9,  data: '2026-12-10', ora: '21:00', casa: 'oppeano',    ospite: 'bgv', risultato: [42, 66] },
+  { tipo: 'Coppa CSI Verona · 2ª giornata', data: '2026-12-15', ora: '21:00', casa: 'bgv', ospite: 'sdeng', risultato: [61, 58] },
   { giornata: 10, data: '2027-01-15', ora: '21:00', casa: 'bgv',        ospite: 'sanantonio' },
   { giornata: 11, data: '2027-01-22', ora: '21:30', casa: 'vigasio',    ospite: 'bgv' }
 ];
